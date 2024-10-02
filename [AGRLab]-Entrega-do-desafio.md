@@ -23,6 +23,6 @@ Artefato: https://github.com/brailog/UnityBuild-Deploy
 Caso você não esteja familiarizado com alguma tecnologia ou conceito que pedimos, sinta-se livre para pesquisar e aprender o que precisar para entregar o desafio da melhor maneira possível. Isso fará parte da avaliação.
 
 Sobre a orientação acima aproveito para explicitar as áreas em que utilizei de ferramentas como ChatGPT para me auxiliar no desenvolvimento. 
-- Utilização do GPT para me ajudar na criação dos script .bat (Tenho mais experiencia com Unix) 
+- Utilização do GPT para me ajudar na criação dos script .bat (Tenho mais experiencia com Shell) 
 - Utilização do GPT para me ajudar na criação da lógica de locomoção da câmera usando mouse. 
 - Utilização do GPT com a Sintaxe do C# por ser uma linguagem que tenho menos experiencia 
