@@ -26,3 +26,4 @@ Sobre a orientação acima aproveito para explicitar as áreas em que utilizei d
 - Utilização do GPT para me ajudar na criação dos script .bat (Tenho mais experiencia com Shell) 
 - Utilização do GPT para me ajudar na criação da lógica de locomoção da câmera usando mouse. 
 - Utilização do GPT com a Sintaxe do C# por ser uma linguagem que tenho menos experiencia 
+- Utilização do GPT para criação do Ícone para o jogo 
